@@ -1,0 +1,165 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  height: 90vh;
+  background-image: url('/pexels-asadphoto-1450360.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.heroSec {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.4);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 50px;
+}
+
+
+#btn{
+  font-size: 16px;
+  background-color: #ff7a00;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+  border-radius: 5px;
+}
+
+#btn:hover{
+  background: #008080;
+  transform: translateY(-2px);
+}
+
+section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.welcome {
+  background: white;
+}
+
+.welcome h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #036f6f;
+}
+
+.welcome p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.highlights {
+  background: #d06603;
+  color: white;
+}
+
+.highlights h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.card-container {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 25vw;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  padding: 1rem;
+  color: #000;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+.card p {
+  padding: 10px 0;
+  color: #666;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .card {
+    width: 40vw;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 40px 5%;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    height: 60vh;
+  }
+
+  .hero h1 {
+    font-size: 24px;
+  }
+
+  .heroSec {
+    padding: 20px;
+  }
+
+  section {
+    padding: 30px 4%;
+  }
+
+  .card {
+    width: 90vw;
+  }
+}

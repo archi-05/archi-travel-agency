@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  padding-top: 68px;
+  overflow-x: hidden;
+}
+
+main {
+  min-height: calc(100vh - 68px);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding-top: 60px;
+  }
+}

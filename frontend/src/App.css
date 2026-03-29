@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  padding-top: 68px;
+}
+
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  background: white;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  border-bottom: 1px solid black;
+}
+
+.navBar h2 {
+  color: #008080;
+  font-weight: 700;
+}
+
+.navMenu {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.navMenu a {
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navMenu a:hover {
+  color: #ff7a00;
+  font-weight: 600;
+}
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+  font-size: 16px;
+}
+
+@media (max-width: 992px) {
+  .navMenu {
+    gap: 15px;
+  }
+}
+  
+@media (max-width: 768px) {
+  .navBar {
+    padding: 15px 4%;
+    gap: 10px;
+  }
+
+  .navMenu {
+    font-size: 0.9rem;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navBar {
+    flex-direction: column;
+    text-align: center;
+    padding: 8px 4%;
+  }
+
+  .navMenu {
+    font-size: 0.7rem;
+    gap: 15px;
+  }
+  footer{
+font-size:12px;
+}
+}
